@@ -1,63 +1,7 @@
 {
- "matches": [
-  {
-   "id": 1796648478846,
-   "date": 1796648478846,
-   "team": "HS’88 O8-1",
-   "clockMs": 1012,
-   "players": [
-    {
-     "name": "Laith Alali",
-     "fieldMs": 1012,
-     "benchMs": 0,
-     "benchCount": 0
-    },
-    {
-     "name": "Mayghen Eloise",
-     "fieldMs": 1012,
-     "benchMs": 0,
-     "benchCount": 0
-    },
-    {
-     "name": "Owen Korte",
-     "fieldMs": 0,
-     "benchMs": 1012,
-     "benchCount": 1
-    },
-    {
-     "name": "Dane Kromosono",
-     "fieldMs": 1012,
-     "benchMs": 0,
-     "benchCount": 0
-    },
-    {
-     "name": "Julian Schuurmans",
-     "fieldMs": 0,
-     "benchMs": 1012,
-     "benchCount": 1
-    },
-    {
-     "name": "Davi Seip",
-     "fieldMs": 1012,
-     "benchMs": 0,
-     "benchCount": 0
-    },
-    {
-     "name": "Limaïro Sling",
-     "fieldMs": 1012,
-     "benchMs": 0,
-     "benchCount": 0
-    },
-    {
-     "name": "Matteo Dante Valente",
-     "fieldMs": 1012,
-     "benchMs": 0,
-     "benchCount": 0
-    }
-   ]
-  }
- ],
+ "matches": [],
  "deleted": [
-  1796648257613
+  1796648257613,
+  1796648478846
  ]
 }
